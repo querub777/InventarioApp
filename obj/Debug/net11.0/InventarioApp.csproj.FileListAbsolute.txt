@@ -1,0 +1,16 @@
+C:\Users\humas\OneDrive\Escritorio\program\fundamentos net\Inventario\InventarioApp\bin\Debug\net11.0\InventarioApp.exe
+C:\Users\humas\OneDrive\Escritorio\program\fundamentos net\Inventario\InventarioApp\bin\Debug\net11.0\InventarioApp.deps.json
+C:\Users\humas\OneDrive\Escritorio\program\fundamentos net\Inventario\InventarioApp\bin\Debug\net11.0\InventarioApp.runtimeconfig.json
+C:\Users\humas\OneDrive\Escritorio\program\fundamentos net\Inventario\InventarioApp\bin\Debug\net11.0\InventarioApp.runtimeconfig.dev.json
+C:\Users\humas\OneDrive\Escritorio\program\fundamentos net\Inventario\InventarioApp\bin\Debug\net11.0\InventarioApp.dll
+C:\Users\humas\OneDrive\Escritorio\program\fundamentos net\Inventario\InventarioApp\bin\Debug\net11.0\InventarioApp.pdb
+C:\Users\humas\OneDrive\Escritorio\program\fundamentos net\Inventario\InventarioApp\obj\Debug\net11.0\InventarioApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\humas\OneDrive\Escritorio\program\fundamentos net\Inventario\InventarioApp\obj\Debug\net11.0\InventarioApp.AssemblyInfoInputs.cache
+C:\Users\humas\OneDrive\Escritorio\program\fundamentos net\Inventario\InventarioApp\obj\Debug\net11.0\InventarioApp.AssemblyInfo.cs
+C:\Users\humas\OneDrive\Escritorio\program\fundamentos net\Inventario\InventarioApp\obj\Debug\net11.0\InventarioApp.csproj.CoreCompileInputs.cache
+C:\Users\humas\OneDrive\Escritorio\program\fundamentos net\Inventario\InventarioApp\obj\Debug\net11.0\InventarioApp.dll
+C:\Users\humas\OneDrive\Escritorio\program\fundamentos net\Inventario\InventarioApp\obj\Debug\net11.0\refint\InventarioApp.dll
+C:\Users\humas\OneDrive\Escritorio\program\fundamentos net\Inventario\InventarioApp\obj\Debug\net11.0\InventarioApp.pdb
+C:\Users\humas\OneDrive\Escritorio\program\fundamentos net\Inventario\InventarioApp\obj\Debug\net11.0\InventarioApp.genruntimeconfig.cache
+C:\Users\humas\OneDrive\Escritorio\program\fundamentos net\Inventario\InventarioApp\obj\Debug\net11.0\ref\InventarioApp.dll
+C:\Users\humas\OneDrive\Escritorio\program\fundamentos net\Inventario\InventarioApp\obj\Debug\net11.0\Inventar.3901D269.Up2Date
